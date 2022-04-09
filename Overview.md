@@ -13,10 +13,10 @@
 ## What we are doing
 
 A new planet has been discovered, and the factions of the 40K universe rush to explore this planet.
-Week one each player will select a landing zone and explore this zone and have one [action](actions.md) remaining.
-When two factions meet at the same location a [battle](battle.md) will occur.
+Week one each player will select a landing zone and explore this zone and have one [action](actions) remaining.
+When two factions meet at the same location a [battle](battle) will occur.
 
-Until then each of your **Order of Battle**s will be able to perform [actions](actions.md).
+Until then each of your **Order of Battle**s will be able to perform [actions](actions).
 
 ## Victory
 
