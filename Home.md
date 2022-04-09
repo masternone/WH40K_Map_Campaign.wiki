@@ -3,7 +3,7 @@
 ## Table of Contents
 
 1. [Overview](overview)
-2. [Initial Force Construction](force construction)
+2. [Initial Force Construction](force_construction)
 3. [Map](map)
 4. [Actions](actions)
 5. [Battle](battle)
