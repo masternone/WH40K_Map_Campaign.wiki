@@ -1,6 +1,6 @@
 # The Map
 
-The [map](/map/Map_Campaign.pdf) will be a 16 x 16 hexagonal grid. As we explore the map we will determine the topography of the
+The [[/map/Map_Campaign.pdf]] will be a 16 x 16 hexagonal grid. As we explore the map we will determine the topography of the
 map. Each hex will have a series of benefits.
 
 # Topography
