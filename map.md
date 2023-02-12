@@ -1,7 +1,7 @@
 # The Map
 
 [[/map/Map_Campaign.jpg]]
-[[/map/Map_Campaign.jpg]]
+[[/map/Map_Campaign_Legend.jpg]]
 There will be an 8 x 8 hexagonal grid. As we explore the map we will determine the topography of the
 map. Each hex will have a series of benefits.
 
